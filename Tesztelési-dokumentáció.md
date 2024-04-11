@@ -3,7 +3,7 @@
 | Megadott adatok | Elvárt viselkedés | Sikeres
 | ----------- | ----------- | ----------- |
 | email: alma, jelszó: alma | Adatok nem kerülnek elküldésre, nem megfelelő e-mail formátumról visszajelzés a felületen | igen |
-| email: alma@alma, jelszó: alma | Adatok elküldésre kerülnek, hibás e-mail vagy jelszó visszajelzése | nem |
+| email: alma@alma, jelszó: alma | Adatok elküldésre kerülnek, hibás e-mail vagy jelszó visszajelzése | nem, nincs visszajelzés a felületen |
 
 # Főoldal
 | Elvárt viselkedés | Sikeres
